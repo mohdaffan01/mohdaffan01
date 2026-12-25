@@ -36,7 +36,6 @@
 
 <sub>
 <a href="https://linkedin.com/in/mohdaffan01">LinkedIn</a> &nbsp;&middot;&nbsp;
-<a href="https://instagram.com/themdaffan">Instagram</a> &nbsp;&middot;&nbsp;
 <a href="https://discord.gg/mdaffan01">Discord</a> &nbsp;|&nbsp;
 Portfolio : <a href="https://affan-personalportfolio.netlify.app/">affan-personalportfolio.netlify.app</a> &nbsp;|&nbsp;
 Email : <a href="mailto:mohdaffan338@gmail.com">mohdaffan338@gmail.com</a>
